@@ -6,9 +6,9 @@ A free, open-source countdown timer for Windows that stays on top of **every scr
 
 ## Download
 
-**[⬇ Download PitchTimer.zip (latest)](https://github.com/CyberFreezeDev-ORG/pitch-timer/releases/latest/download/PitchTimer.zip)**. Unzip it and double-click `PitchTimer.exe`. There is nothing to install. It runs on Windows 10 and 11.
+**[⬇ Download PitchTimer.exe (latest)](https://github.com/CyberFreezeDev-ORG/pitch-timer/releases/latest/download/PitchTimer.exe)**, then double-click it. There is nothing to install and nothing to unzip. It runs on Windows 10 and 11.
 
-All versions, checksums and the bare exe are on the [Releases page](https://github.com/CyberFreezeDev-ORG/pitch-timer/releases).
+All versions and checksums are on the [Releases page](https://github.com/CyberFreezeDev-ORG/pitch-timer/releases).
 
 > **"Windows protected your PC"?** The exe is not code-signed yet, so SmartScreen warns on first run. Click **More info**, then **Run anyway**. You can check the download against the SHA-256 checksum on the release page, or build it yourself from this source (see [Build](#build)).
 
@@ -58,7 +58,7 @@ sh build.sh                 # MinGW gcc + windres (Git Bash); output: build/Pitc
 python tools/make_icon.py   # only to redraw res/app.ico (needs Pillow)
 ```
 
-Source: `src/timer.c` (Win32 C, one file). `res/` holds the icon, manifest (per-monitor DPI, common controls v6) and version info. To package a release: `PitchTimer.exe` plus `dist/How to use.txt`, zipped as `PitchTimer.zip`.
+Source: `src/timer.c` (Win32 C, one file). `res/` holds the icon, manifest (per-monitor DPI, common controls v6) and version info. Releases ship `build/PitchTimer.exe` as the download.
 
 ## Licence
 
