@@ -1,0 +1,24 @@
+Pitch Timer - by CyberFreezeDev
+
+1. Unzip, then double-click PitchTimer.exe. Nothing to install.
+   If Windows says "Windows protected your PC", click "More info", then "Run anyway".
+2. The timer appears in the bottom-right corner of EVERY screen (laptop and projector)
+   and stays on top of PowerPoint slides. Default: 8 minutes.
+
+Buttons (small hexagons on the right):
+   Play / Pause      start or pause            (Ctrl+Alt+S from anywhere)
+   Circular arrow    reset (while running, click twice)   (Ctrl+Alt+R)
+   Dash              hide to the system tray   (Ctrl+Alt+H)
+
+Set the time:  double-click the digits and type minutes and seconds, or
+               right-click > Quick times.
+At 00:00:      four beeps and a red flash.
+Last minute:   digits turn amber.
+
+Right-click the timer for: position (any corner), size, background
+see-through level, start with Windows, and Exit.
+Hidden it? Click the tray icon or open PitchTimer.exe again.
+You can also drag the timer by its digits.
+
+Free and open source (MIT). Source, updates and checksums:
+https://github.com/CyberFreezeDev-ORG/pitch-timer

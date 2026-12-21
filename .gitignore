@@ -1,0 +1,7 @@
+build/
+dist/*.exe
+dist/*.zip
+# internal: test captures of a real desktop, and the audit notes
+docs/shots/
+AUDIT.md
+docs/web/
